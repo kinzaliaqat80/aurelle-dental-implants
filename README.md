@@ -12,9 +12,9 @@ The clinic, specialists, prices and patient stories in the interface are sample 
 
 ## Live demo
 
-GitHub Pages link to be added after publish.
+[View the live site](https://kinzaliaqat80.github.io/aurelle-dental-implants/)
 
-To publish: repository **Settings → Pages → Build and deployment → Deploy from a branch**, select the `main` branch and the root folder, then add the generated Pages URL here and in the repository About section.
+
 
 ## Screenshots
 
